@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Контакты - УралВагонЗавод</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="dark-header">
+        <div class="logo">
+            <h1>УралВагонЗавод</h1>
+        </div>
+        <nav class="main-nav">
+            <a href="index.html">Главная</a>
+            <a href="about.html">О нас</a>
+            <a href="contacts.html">Контакты</a>
+            <a href="study.html">Обучение</a>
+        </nav>
+    </header>
+
+    <main class="white-background">
+        <section class="contact-info">
+            <h2>Как нас найти</h2>
+            <div class="contact-grid">
+                <div class="contact-text">
+                    <p><strong>Адрес:</strong> 622007, Свердловская обл., г. Нижний Тагил, Восточное шоссе, 28</p>
+                    <p><strong>Телефон приемной:</strong> +7 (3435) 33-12-09</p>
+                    <p><strong>Email:</strong> uvz@uvz.ru (по общим вопросам)</p>
+                    <p><strong>Отдел кадров:</strong> +7 (3435) 00-11-22</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="feedback">
+            <h2>Напишите нам</h2>
+            <form id="contactForm" class="uvz-form">
+                <div class="form-group">
+                    <label>Ваше имя:</label><br>
+                    <input type="text" id="name" placeholder="Введите имя..." required>
+                </div>
+                <div class="form-group">
+                    <label>Ваш Email:</label><br>
+                    <input type="email" id="email" placeholder="example@mail.ru" required>
+                </div>
+                <div class="form-group">
+                    <label>Сообщение:</label><br>
+                    <textarea id="message" rows="5" placeholder="Что вы хотите сказать заводу?"></textarea>
+                </div>
+                <button type="submit" class="uvz-button">Отправить сообщение</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>Сделано студентом для УВЗ. 2024. Нижний Тагил, Свердловская область.</p>
+        <p>Телефон: +7 (3435) 00-00-00</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
